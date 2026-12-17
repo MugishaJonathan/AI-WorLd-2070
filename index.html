@@ -1,0 +1,2157 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI-WorLd-2070 — Autonomous Civilization &amp; Neural Horizon Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    /* ==========================================================================
+       AI-WorLd-2070 GLASSMORPHISM DESIGN SYSTEM & CUSTOM STYLESHEET
+       Engineered for deep-space atmospheric depth, layered frosted glass panels,
+       refractive specular edges, and responsive multi-directory navigation.
+       ========================================================================== */
+    :root {
+      --bg-void: #030712;
+      --bg-nebula-1: rgba(14, 165, 233, 0.16);
+      --bg-nebula-2: rgba(139, 92, 246, 0.18);
+      --bg-nebula-3: rgba(16, 185, 129, 0.12);
+      --glass-surface: rgba(15, 23, 42, 0.56);
+      --glass-surface-elevated: rgba(23, 33, 58, 0.68);
+      --glass-surface-subtle: rgba(15, 23, 42, 0.38);
+      --glass-border: rgba(255, 255, 255, 0.12);
+      --glass-border-bright: rgba(56, 189, 248, 0.36);
+      --glass-highlight: inset 0 1px 0 0 rgba(255, 255, 255, 0.18);
+      --accent-cyan: #38bdf8;
+      --accent-violet: #a78bfa;
+      --accent-emerald: #34d399;
+      --accent-amber: #fbbf24;
+      --accent-rose: #fb7185;
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --shadow-glass: 0 20px 50px -12px rgba(2, 6, 23, 0.78), 0 0 28px -6px rgba(56, 189, 248, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(56, 189, 248, 0.35) rgba(15, 23, 42, 0.4);
+    }
+
+    *::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+
+    *::-webkit-scrollbar-track {
+      background: rgba(15, 23, 42, 0.45);
+    }
+
+    *::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, rgba(56, 189, 248, 0.45), rgba(167, 139, 250, 0.45));
+      border-radius: 9999px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-void);
+      color: var(--text-primary);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-color: var(--bg-void);
+      background-image:
+        radial-gradient(circle at 12% 14%, var(--bg-nebula-1) 0%, transparent 42%),
+        radial-gradient(circle at 86% 22%, var(--bg-nebula-2) 0%, transparent 45%),
+        radial-gradient(circle at 52% 84%, var(--bg-nebula-3) 0%, transparent 48%),
+        linear-gradient(180deg, #020617 0%, #060d1f 52%, #030712 100%);
+      background-attachment: fixed;
+    }
+
+    .font-display {
+      font-family: 'Orbitron', sans-serif;
+      letter-spacing: 0.04em;
+    }
+
+    .font-mono-code {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Ambient animated aurora orbs behind glass panels */
+    .ambient-canvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .aurora-orb {
+      position: absolute;
+      border-radius: 9999px;
+      filter: blur(95px);
+      opacity: 0.42;
+      animation: orbDrift 22s ease-in-out infinite alternate;
+    }
+
+    .aurora-orb-1 {
+      width: 460px;
+      height: 460px;
+      top: -110px;
+      left: -80px;
+      background: radial-gradient(circle, rgba(14, 165, 233, 0.55), rgba(56, 189, 248, 0.05));
+    }
+
+    .aurora-orb-2 {
+      width: 520px;
+      height: 520px;
+      top: 28%;
+      right: -130px;
+      background: radial-gradient(circle, rgba(139, 92, 246, 0.5), rgba(167, 139, 250, 0.04));
+      animation-delay: -7s;
+    }
+
+    .aurora-orb-3 {
+      width: 440px;
+      height: 440px;
+      bottom: -120px;
+      left: 28%;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.42), rgba(52, 211, 153, 0.03));
+      animation-delay: -13s;
+    }
+
+    @keyframes orbDrift {
+      0% {
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+      50% {
+        transform: translate3d(38px, -28px, 0) scale(1.07);
+      }
+      100% {
+        transform: translate3d(-24px, 34px, 0) scale(0.96);
+      }
+    }
+
+    /* Subtle cybernetic grid overlay */
+    .cyber-grid-overlay {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse at center, black 45%, transparent 92%);
+      -webkit-mask-image: radial-gradient(ellipse at center, black 45%, transparent 92%);
+    }
+
+    /* Core Glassmorphism Containers */
+    .glass-panel {
+      background: var(--glass-surface);
+      backdrop-filter: blur(22px) saturate(165%);
+      -webkit-backdrop-filter: blur(22px) saturate(165%);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--shadow-glass), var(--glass-highlight);
+    }
+
+    .glass-panel-elevated {
+      background: var(--glass-surface-elevated);
+      backdrop-filter: blur(28px) saturate(185%);
+      -webkit-backdrop-filter: blur(28px) saturate(185%);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 25px 60px -15px rgba(2, 6, 23, 0.85), inset 0 1px 0 0 rgba(255, 255, 255, 0.22);
+    }
+
+    .glass-card {
+      background: linear-gradient(145deg, rgba(30, 41, 59, 0.52) 0%, rgba(15, 23, 42, 0.64) 100%);
+      backdrop-filter: blur(18px) saturate(160%);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      box-shadow: 0 12px 32px -8px rgba(2, 6, 23, 0.68), inset 0 1px 0 0 rgba(255, 255, 255, 0.16);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(56, 189, 248, 0.42);
+      box-shadow: 0 20px 44px -10px rgba(2, 6, 23, 0.82), 0 0 24px -4px rgba(56, 189, 248, 0.22), inset 0 1px 0 0 rgba(255, 255, 255, 0.26);
+    }
+
+    .glass-pill {
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.14);
+      transition: all 0.22s ease;
+    }
+
+    .glass-pill:hover {
+      background: rgba(30, 41, 59, 0.78);
+      border-color: rgba(56, 189, 248, 0.45);
+      color: #ffffff;
+    }
+
+    .glass-pill.active-nav {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.28), rgba(139, 92, 246, 0.28));
+      border-color: rgba(56, 189, 248, 0.65);
+      color: #ffffff;
+      box-shadow: 0 0 20px rgba(56, 189, 248, 0.25), inset 0 1px 0 0 rgba(255, 255, 255, 0.3);
+    }
+
+    .glass-input {
+      background: rgba(2, 6, 23, 0.52);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      box-shadow: inset 0 2px 6px rgba(2, 6, 23, 0.55);
+      transition: border-color 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+    }
+
+    .glass-input:focus {
+      outline: none;
+      background: rgba(15, 23, 42, 0.78);
+      border-color: rgba(56, 189, 248, 0.72);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.18), inset 0 2px 6px rgba(2, 6, 23, 0.65);
+    }
+
+    .glass-btn-primary {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.85) 0%, rgba(99, 102, 241, 0.85) 100%);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      box-shadow: 0 10px 25px -6px rgba(14, 165, 233, 0.5), inset 0 1px 0 0 rgba(255, 255, 255, 0.38);
+      transition: all 0.22s ease;
+    }
+
+    .glass-btn-primary:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.08);
+      box-shadow: 0 14px 30px -6px rgba(14, 165, 233, 0.65), inset 0 1px 0 0 rgba(255, 255, 255, 0.48);
+    }
+
+    .glass-btn-social {
+      background: rgba(15, 23, 42, 0.62);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 8px 20px -6px rgba(2, 6, 23, 0.6), inset 0 1px 0 0 rgba(255, 255, 255, 0.18);
+      transition: all 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .glass-btn-social:hover {
+      transform: translateY(-2px);
+      border-color: rgba(56, 189, 248, 0.5);
+      background: rgba(30, 41, 59, 0.84);
+    }
+
+    .glass-btn-tiktok:hover {
+      border-color: rgba(244, 63, 94, 0.65);
+      box-shadow: 0 10px 26px -6px rgba(244, 63, 94, 0.35), inset 0 1px 0 0 rgba(255, 255, 255, 0.25);
+    }
+
+    .glass-btn-whatsapp:hover {
+      border-color: rgba(16, 185, 129, 0.65);
+      box-shadow: 0 10px 26px -6px rgba(16, 185, 129, 0.35), inset 0 1px 0 0 rgba(255, 255, 255, 0.25);
+    }
+
+    .text-gradient-cyber {
+      background: linear-gradient(120deg, #f8fafc 0%, #38bdf8 48%, #c084fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .badge-glow-cyan {
+      background: rgba(14, 165, 233, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.38);
+      color: #7dd3fc;
+    }
+
+    .badge-glow-violet {
+      background: rgba(139, 92, 246, 0.16);
+      border: 1px solid rgba(167, 139, 250, 0.38);
+      color: #ddd6fe;
+    }
+
+    .badge-glow-emerald {
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(52, 211, 153, 0.38);
+      color: #a7f3d0;
+    }
+
+    .badge-glow-amber {
+      background: rgba(245, 158, 11, 0.16);
+      border: 1px solid rgba(251, 191, 36, 0.38);
+      color: #fde68a;
+    }
+
+    /* Animated scanline for futuristic video/telemetry viewport */
+    .scanline-sweep {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .scanline-sweep::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        transparent 0%,
+        rgba(56, 189, 248, 0.08) 50%,
+        transparent 100%
+      );
+      height: 36%;
+      animation: scanSweep 5.5s linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes scanSweep {
+      0% {
+        transform: translateY(-100%);
+      }
+      100% {
+        transform: translateY(320%);
+      }
+    }
+
+    /* View panel transitions */
+    .view-section {
+      display: none;
+      animation: panelFadeIn 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .view-section.active-view {
+      display: block;
+    }
+
+    @keyframes panelFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Pulse indicator */
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 9999px;
+      background-color: #34d399;
+      box-shadow: 0 0 10px #34d399;
+      animation: livePulse 2s infinite;
+    }
+
+    @keyframes livePulse {
+      0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 0.45;
+        transform: scale(0.82);
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sky-500/30 selection:text-sky-100">
+  <!-- Ambient Background Layers -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="aurora-orb aurora-orb-1"></div>
+    <div class="aurora-orb aurora-orb-2"></div>
+    <div class="aurora-orb aurora-orb-3"></div>
+  </div>
+  <div class="cyber-grid-overlay" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       STICKY GLASSMORPHISM HEADER WITH AUTOMATIC LIVE SEARCH & DIRECTORY LINKS
+       ======================================================================== -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/65 backdrop-blur-2xl shadow-[0_12px_40px_rgba(2,6,23,0.75)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between gap-3 py-3.5">
+        <!-- Brand Identity -->
+        <button type="button" data-route="home" class="route-trigger group flex items-center gap-3 text-left focus:outline-none">
+          <div class="relative flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-400/25 via-indigo-500/25 to-purple-500/25 border border-sky-400/40 shadow-[0_0_24px_rgba(56,189,248,0.3)] group-hover:border-sky-300 transition-all">
+            <i data-lucide="cpu" class="w-6 h-6 text-sky-300 group-hover:scale-110 transition-transform"></i>
+            <span class="live-dot absolute -top-1 -right-1"></span>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-display text-lg sm:text-xl font-extrabold tracking-wider text-gradient-cyber">AI-WorLd-2070</span>
+              <span class="hidden md:inline-flex items-center rounded-full px-2 py-0.5 text-[10px] font-mono-code uppercase tracking-widest badge-glow-cyan">v70.4</span>
+            </div>
+            <p class="text-[11px] text-slate-400 tracking-wide">Neural Civilization &amp; Media Archive</p>
+          </div>
+        </button>
+
+        <!-- Primary Navigation Links (Includes About -> Images Folder & Videos Folder) -->
+        <nav aria-label="Primary Directory Navigation" class="hidden xl:flex items-center gap-2">
+          <button type="button" data-route="home" class="route-trigger glass-pill active-nav px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-200 flex items-center gap-1.5">
+            <i data-lucide="compass" class="w-3.5 h-3.5 text-sky-300"></i>
+            <span>Overview</span>
+          </button>
+
+          <!-- About Dropdown / Hub linking directly to Images Folder & Videos Folder -->
+          <div class="relative" id="aboutNavDropdownWrapper">
+            <button type="button" id="aboutNavDropdownBtn" aria-expanded="false" class="glass-pill px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-200 flex items-center gap-1.5">
+              <i data-lucide="info" class="w-3.5 h-3.5 text-violet-300"></i>
+              <span>About</span>
+              <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400 transition-transform duration-200" id="aboutChevronIcon"></i>
+            </button>
+
+            <div id="aboutNavDropdownMenu" class="hidden absolute left-0 mt-2.5 w-72 rounded-2xl glass-panel-elevated p-2 z-50 border border-sky-400/25">
+              <div class="px-3 py-2 border-b border-white/10 mb-1.5">
+                <p class="text-[11px] font-mono-code uppercase tracking-wider text-sky-300">About &amp; Directory Nodes</p>
+                <p class="text-xs text-slate-300 mt-0.5">Explore AI-WorLd-2070 architecture and media folders.</p>
+              </div>
+              <button type="button" data-route="about" class="route-trigger w-full flex items-start gap-3 p-2.5 rounded-xl hover:bg-white/10 transition-colors text-left">
+                <div class="p-2 rounded-lg bg-violet-500/20 border border-violet-400/30 text-violet-300 shrink-0">
+                  <i data-lucide="sparkles" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-semibold text-white">About AI-WorLd-2070</div>
+                  <div class="text-[11px] text-slate-400">Mission, neural timeline &amp; governance</div>
+                </div>
+              </button>
+              <a href="Images/" data-route="images-folder" class="route-trigger w-full flex items-start gap-3 p-2.5 rounded-xl hover:bg-white/10 transition-colors text-left mt-1">
+                <div class="p-2 rounded-lg bg-sky-500/20 border border-sky-400/30 text-sky-300 shrink-0">
+                  <i data-lucide="folder-open" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-semibold text-white flex items-center gap-1.5">
+                    <span>Images Folder</span>
+                    <span class="text-[10px] font-mono-code px-1.5 py-0.2 rounded bg-sky-500/20 text-sky-300">Images/</span>
+                  </div>
+                  <div class="text-[11px] text-slate-400">High-res 2070 visual renders &amp; blueprints</div>
+                </div>
+              </a>
+              <a href="Videos/" data-route="videos-folder" class="route-trigger w-full flex items-start gap-3 p-2.5 rounded-xl hover:bg-white/10 transition-colors text-left mt-1">
+                <div class="p-2 rounded-lg bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 shrink-0">
+                  <i data-lucide="film" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-semibold text-white flex items-center gap-1.5">
+                    <span>Videos Folder</span>
+                    <span class="text-[10px] font-mono-code px-1.5 py-0.2 rounded bg-emerald-500/20 text-emerald-300">Videos/</span>
+                  </div>
+                  <div class="text-[11px] text-slate-400">Holographic simulations &amp; field logs</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <a href="Images/" data-route="images-folder" class="route-trigger glass-pill px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-200 flex items-center gap-1.5">
+            <i data-lucide="image" class="w-3.5 h-3.5 text-sky-300"></i>
+            <span>Images Folder</span>
+          </a>
+
+          <a href="Videos/" data-route="videos-folder" class="route-trigger glass-pill px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-200 flex items-center gap-1.5">
+            <i data-lucide="video" class="w-3.5 h-3.5 text-emerald-300"></i>
+            <span>Videos Folder</span>
+          </a>
+
+          <a href="Documents/" data-route="documents-folder" class="route-trigger glass-pill px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-200 flex items-center gap-1.5">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-amber-300"></i>
+            <span>Documents</span>
+          </a>
+        </nav>
+
+        <!-- Automatic Instant Search Bar -->
+        <div class="relative flex-1 max-w-md min-w-[220px]" id="globalSearchWrapper">
+          <div class="relative flex items-center">
+            <i data-lucide="search" class="w-4 h-4 text-sky-300 absolute left-3.5 pointer-events-none"></i>
+            <input
+              type="search"
+              id="automaticSearchInput"
+              autocomplete="off"
+              placeholder="Auto-search 2070 modules, Images, Videos, Docs..."
+              aria-label="Automatic search across AI-WorLd-2070"
+              class="glass-input w-full pl-10 pr-20 py-2 rounded-xl text-xs sm:text-sm text-white placeholder-slate-400"
+            />
+            <div class="absolute right-2 flex items-center gap-1">
+              <button type="button" id="clearSearchBtn" class="hidden p-1 rounded-lg text-slate-400 hover:text-white hover:bg-white/10" title="Clear search">
+                <i data-lucide="x" class="w-3.5 h-3.5"></i>
+              </button>
+              <kbd class="hidden sm:inline-block px-1.5 py-0.5 text-[10px] font-mono-code text-slate-400 bg-white/5 border border-white/10 rounded">/</kbd>
+            </div>
+          </div>
+
+          <!-- Instant Live Search Results Dropdown -->
+          <div id="automaticSearchResults" class="hidden absolute right-0 left-0 mt-2 rounded-2xl glass-panel-elevated border border-sky-400/30 shadow-2xl overflow-hidden z-50">
+            <div class="flex items-center justify-between px-3.5 py-2 border-b border-white/10 bg-slate-900/60">
+              <span class="text-[11px] font-mono-code uppercase tracking-wider text-sky-300 flex items-center gap-1.5">
+                <span class="live-dot"></span>
+                <span>Automatic Neural Index</span>
+              </span>
+              <span id="searchMatchCounter" class="text-[11px] text-slate-400 font-mono-code">0 matches</span>
+            </div>
+            <div id="searchResultsList" class="max-h-80 overflow-y-auto divide-y divide-white/5 p-1.5"></div>
+            <div class="px-3.5 py-2 bg-slate-950/60 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
+              <span>Type to filter instantly across all folders</span>
+              <button type="button" id="viewAllSearchMatchesBtn" class="text-sky-300 hover:text-sky-200 font-medium">Open in Directory →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button type="button" id="mobileNavToggle" aria-label="Toggle Menu" class="xl:hidden glass-pill p-2.5 rounded-xl text-slate-200">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Mobile & Tablet Responsive Navigation Drawer -->
+      <div id="mobileNavDrawer" class="hidden xl:hidden pb-4 pt-1 border-t border-white/10">
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+          <button type="button" data-route="home" class="route-trigger glass-pill active-nav px-3 py-2.5 rounded-xl text-xs font-semibold text-left flex items-center gap-2">
+            <i data-lucide="compass" class="w-4 h-4 text-sky-300"></i>
+            <span>Overview</span>
+          </button>
+          <a href="about.html" data-route="about" class="route-trigger glass-pill px-3 py-2.5 rounded-xl text-xs font-semibold text-left flex items-center gap-2">
+            <i data-lucide="info" class="w-4 h-4 text-violet-300"></i>
+            <span>About 2070</span>
+          </a>
+          <a href="Images/" data-route="images-folder" class="route-trigger glass-pill px-3 py-2.5 rounded-xl text-xs font-semibold text-left flex items-center gap-2">
+            <i data-lucide="folder-open" class="w-4 h-4 text-sky-300"></i>
+            <span>Images Folder</span>
+          </a>
+          <a href="Videos/" data-route="videos-folder" class="route-trigger glass-pill px-3 py-2.5 rounded-xl text-xs font-semibold text-left flex items-center gap-2">
+            <i data-lucide="film" class="w-4 h-4 text-emerald-300"></i>
+            <span>Videos Folder</span>
+          </a>
+          <a href="Documents/" data-route="documents-folder" class="route-trigger glass-pill px-3 py-2.5 rounded-xl text-xs font-semibold text-left flex items-center gap-2">
+            <i data-lucide="file-text" class="w-4 h-4 text-amber-300"></i>
+            <span>Documents</span>
+          </a>
+          <a href="contact.html" data-route="contact" class="route-trigger glass-pill px-3 py-2.5 rounded-xl text-xs font-semibold text-left flex items-center gap-2">
+            <i data-lucide="send" class="w-4 h-4 text-rose-300"></i>
+            <span>Contact</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       MAIN VIEWPORT CONTAINER
+       ======================================================================== -->
+  <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
+
+    <!-- Quick Directory Breadcrumb & Live Status Strip -->
+    <div class="glass-panel rounded-2xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-3 text-xs">
+      <div class="flex items-center gap-2 text-slate-300">
+        <span class="font-mono-code text-sky-300">root://AI-WorLd-2070</span>
+        <span class="text-slate-500">/</span>
+        <span id="activeBreadcrumbLabel" class="font-semibold text-white">Overview</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <a href="about.html" data-route="about" class="route-trigger text-violet-300 hover:text-violet-200 underline decoration-violet-400/40 underline-offset-4 transition-colors">About</a>
+        <span class="text-slate-600">•</span>
+        <a href="Images/" data-route="images-folder" class="route-trigger text-sky-300 hover:text-sky-200 underline decoration-sky-400/40 underline-offset-4 transition-colors">Images Folder</a>
+        <span class="text-slate-600">•</span>
+        <a href="Videos/" data-route="videos-folder" class="route-trigger text-emerald-300 hover:text-emerald-200 underline decoration-emerald-400/40 underline-offset-4 transition-colors">Videos Folder</a>
+        <span class="text-slate-600">•</span>
+        <a href="Documents/" data-route="documents-folder" class="route-trigger text-amber-300 hover:text-amber-200 underline decoration-amber-400/40 underline-offset-4 transition-colors">Documents Folder</a>
+      </div>
+    </div>
+
+    <!-- ======================================================================
+         VIEW 1: HOME / OVERVIEW PORTAL
+         ====================================================================== -->
+    <section id="view-home" class="view-section active-view space-y-10">
+      <!-- Hero Glass Showcase -->
+      <div class="glass-panel rounded-3xl p-6 sm:p-8 lg:p-10 relative overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full badge-glow-cyan text-xs font-medium">
+              <span class="live-dot"></span>
+              <span>SYNTHETIC EPOCH 2070 • GLOBAL AUTONOMOUS GRID</span>
+            </div>
+
+            <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight text-white">
+              Architecting Humanity’s <span class="text-gradient-cyber">Neural Horizon</span> in 2070
+            </h1>
+
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl">
+              Welcome to <strong class="text-white">AI-WorLd-2070</strong> — an interactive glassmorphic portal documenting planetary superintelligence, orbital habitats, bio-synthetic longevity, and curated media repositories across our Images, Videos, and Documents folders.
+            </p>
+
+            <!-- Primary CTA Cluster (Includes direct About, Images Folder, Videos Folder links) -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="about.html" data-route="about" class="route-trigger glass-btn-primary px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white flex items-center gap-2">
+                <i data-lucide="orbit" class="w-4 h-4"></i>
+                <span>Explore About 2070</span>
+              </a>
+              <a href="Images/" data-route="images-folder" class="route-trigger glass-pill px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold text-sky-200 flex items-center gap-2">
+                <i data-lucide="folder-open" class="w-4 h-4 text-sky-300"></i>
+                <span>Open Images Folder</span>
+              </a>
+              <a href="Videos/" data-route="videos-folder" class="route-trigger glass-pill px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold text-emerald-200 flex items-center gap-2">
+                <i data-lucide="play-circle" class="w-4 h-4 text-emerald-300"></i>
+                <span>Open Videos Folder</span>
+              </a>
+            </div>
+
+            <!-- Telemetry KPI Strip -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3">
+              <div class="glass-card rounded-2xl p-3.5">
+                <div class="text-[11px] font-mono-code text-slate-400 uppercase">Compute Capacity</div>
+                <div class="font-display text-lg sm:text-xl font-bold text-sky-300 mt-1">84.6 ZettaFLOPS</div>
+                <div class="text-[11px] text-emerald-400 mt-0.5">+14.2% orbital nodes</div>
+              </div>
+              <div class="glass-card rounded-2xl p-3.5">
+                <div class="text-[11px] font-mono-code text-slate-400 uppercase">Smart Arcologies</div>
+                <div class="font-display text-lg sm:text-xl font-bold text-violet-300 mt-1">1,420 Cities</div>
+                <div class="text-[11px] text-slate-300 mt-0.5">Zero-carbon AI grids</div>
+              </div>
+              <div class="glass-card rounded-2xl p-3.5">
+                <div class="text-[11px] font-mono-code text-slate-400 uppercase">Archive Assets</div>
+                <div class="font-display text-lg sm:text-xl font-bold text-emerald-300 mt-1">24 Files</div>
+                <div class="text-[11px] text-slate-300 mt-0.5">Images, Videos &amp; Docs</div>
+              </div>
+              <div class="glass-card rounded-2xl p-3.5">
+                <div class="text-[11px] font-mono-code text-slate-400 uppercase">Neural Latency</div>
+                <div class="font-display text-lg sm:text-xl font-bold text-amber-300 mt-1">0.18 ms</div>
+                <div class="text-[11px] text-emerald-400 mt-0.5">Quantum entanglement</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visual Frame -->
+          <div class="lg:col-span-5">
+            <div class="glass-card rounded-3xl p-3 border border-sky-400/25 scanline-sweep">
+              <div class="relative rounded-2xl overflow-hidden aspect-[16/10]">
+                <img
+                  src="Images/hero-metropolis-2070.jpg"
+                  onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22500%22><defs><linearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22><stop offset=%220%25%22 stop-color=%22%23020617%22/><stop offset=%2250%25%22 stop-color=%22%230c4a6e%22/><stop offset=%22100%25%22 stop-color=%22%23311042%22/></linearGradient></defs><rect width=%22100%25%22 height=%22100%25%22 fill=%22url(%23g)%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%2338bdf8%22 font-family=%22monospace%22 font-size=%2222%22 text-anchor=%22middle%22>AI-WorLd-2070 // Images/hero-metropolis-2070.jpg</text></svg>'"
+                  alt="AI-WorLd-2070 Metropolis Skyline"
+                  class="w-full h-full object-cover"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+                <div class="absolute bottom-3 left-3 right-3 glass-panel rounded-xl p-3 flex items-center justify-between gap-2">
+                  <div>
+                    <p class="text-[10px] font-mono-code uppercase tracking-wider text-sky-300">Sector 01 • Neo-Kampala &amp; Orbital Spire</p>
+                    <p class="text-xs font-semibold text-white">Autonomous Skyway &amp; Neural Mesh 2070</p>
+                  </div>
+                  <a href="Images/" data-route="images-folder" class="route-trigger px-2.5 py-1.5 rounded-lg bg-sky-500/25 border border-sky-400/40 text-[11px] font-semibold text-sky-200 hover:bg-sky-500/40 transition-colors">
+                    Inspect
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- About & Direct Folder Gateway Cards -->
+      <div class="space-y-4">
+        <div class="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <span class="text-xs font-mono-code uppercase tracking-widest text-sky-300">Directory Architecture</span>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-white mt-1">About AI-WorLd-2070 &amp; Media Repositories</h2>
+          </div>
+          <p class="text-xs text-slate-400 max-w-md">Direct glassmorphic portals linking the About manifesto to our Images Folder, Videos Folder, and Documents Folder.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Card 1: About.html -->
+          <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <div class="p-2.5 rounded-xl bg-violet-500/20 border border-violet-400/35 text-violet-300">
+                  <i data-lucide="cpu" class="w-5 h-5"></i>
+                </div>
+                <span class="text-[11px] font-mono-code px-2.5 py-0.5 rounded-full badge-glow-violet">about.html</span>
+              </div>
+              <h3 class="font-display text-base font-bold text-white">About AI-WorLd-2070</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Discover how cooperative AGI, climate restoration engines, and sovereign African &amp; global innovation hubs converged by 2070.
+              </p>
+              <div class="pt-1 flex flex-wrap gap-1.5">
+                <a href="Images/" data-route="images-folder" class="route-trigger text-[11px] px-2.5 py-1 rounded-lg bg-sky-500/15 border border-sky-400/30 text-sky-300 hover:bg-sky-500/25">→ Images Folder</a>
+                <a href="Videos/" data-route="videos-folder" class="route-trigger text-[11px] px-2.5 py-1 rounded-lg bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 hover:bg-emerald-500/25">→ Videos Folder</a>
+              </div>
+            </div>
+            <a href="about.html" data-route="about" class="route-trigger mt-5 w-full py-2.5 rounded-xl glass-pill text-xs font-semibold text-white flex items-center justify-center gap-1.5">
+              <span>Read About Manifesto</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+
+          <!-- Card 2: Images Folder -->
+          <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <div class="p-2.5 rounded-xl bg-sky-500/20 border border-sky-400/35 text-sky-300">
+                  <i data-lucide="folder-open" class="w-5 h-5"></i>
+                </div>
+                <span class="text-[11px] font-mono-code px-2.5 py-0.5 rounded-full badge-glow-cyan">Images/</span>
+              </div>
+              <h3 class="font-display text-base font-bold text-white">Images Folder</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Browse 8K neural renders of quantum processor chambers, orbital habitats, cybernetic bio-labs, and autonomous arcologies.
+              </p>
+              <div class="flex items-center gap-2 text-[11px] text-slate-400 font-mono-code">
+                <i data-lucide="image" class="w-3.5 h-3.5 text-sky-300"></i>
+                <span>8 High-Resolution Visuals</span>
+              </div>
+            </div>
+            <a href="Images/" data-route="images-folder" class="route-trigger mt-5 w-full py-2.5 rounded-xl glass-pill text-xs font-semibold text-sky-200 flex items-center justify-center gap-1.5">
+              <span>Browse Images Folder</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+
+          <!-- Card 3: Videos Folder -->
+          <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <div class="p-2.5 rounded-xl bg-emerald-500/20 border border-emerald-400/35 text-emerald-300">
+                  <i data-lucide="film" class="w-5 h-5"></i>
+                </div>
+                <span class="text-[11px] font-mono-code px-2.5 py-0.5 rounded-full badge-glow-emerald">Videos/</span>
+              </div>
+              <h3 class="font-display text-base font-bold text-white">Videos Folder</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Launch interactive holographic simulation streams, synthetic canvas telemetry visualizers, and 2070 expedition logs.
+              </p>
+              <div class="flex items-center gap-2 text-[11px] text-slate-400 font-mono-code">
+                <i data-lucide="play" class="w-3.5 h-3.5 text-emerald-300"></i>
+                <span>6 Interactive Streams</span>
+              </div>
+            </div>
+            <a href="Videos/" data-route="videos-folder" class="route-trigger mt-5 w-full py-2.5 rounded-xl glass-pill text-xs font-semibold text-emerald-200 flex items-center justify-center gap-1.5">
+              <span>Open Videos Folder</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+
+          <!-- Card 4: Documents Folder -->
+          <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <div class="p-2.5 rounded-xl bg-amber-500/20 border border-amber-400/35 text-amber-300">
+                  <i data-lucide="folder-archive" class="w-5 h-5"></i>
+                </div>
+                <span class="text-[11px] font-mono-code px-2.5 py-0.5 rounded-full badge-glow-amber">Documents/</span>
+              </div>
+              <h3 class="font-display text-base font-bold text-white">Documents Folder</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Access technical whitepapers, AGI safety treaties, quantum architecture specs, and downloadable project documentation.
+              </p>
+              <div class="flex items-center gap-2 text-[11px] text-slate-400 font-mono-code">
+                <i data-lucide="file-check" class="w-3.5 h-3.5 text-amber-300"></i>
+                <span>6 Technical Whitepapers</span>
+              </div>
+            </div>
+            <a href="Documents/" data-route="documents-folder" class="route-trigger mt-5 w-full py-2.5 rounded-xl glass-pill text-xs font-semibold text-amber-200 flex items-center justify-center gap-1.5">
+              <span>Open Documents Folder</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Pillars & Interactive Telemetry Chart -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Core Pillars -->
+        <div class="lg:col-span-7 glass-panel rounded-3xl p-6 space-y-5">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-xs font-mono-code uppercase tracking-wider text-violet-300">Civilization Stack</span>
+              <h3 class="font-display text-lg sm:text-xl font-bold text-white mt-0.5">Core Pillars of 2070</h3>
+            </div>
+            <span class="text-xs font-mono-code text-slate-400">4 Active Domains</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="glass-card rounded-2xl p-4 space-y-2.5">
+              <div class="aspect-[4/3] rounded-xl overflow-hidden border border-white/10">
+                <img
+                  src="Images/quantum-core-2070.jpg"
+                  onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22450%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%230f172a%22/><circle cx=%22300%22 cy=%22225%22 r=%2295%22 fill=%22none%22 stroke=%22%2338bdf8%22 stroke-width=%224%22/><text x=%2250%25%22 y=%2288%25%22 fill=%22%237dd3fc%22 font-family=%22monospace%22 font-size=%2216%22 text-anchor=%22middle%22>Images/quantum-core-2070.jpg</text></svg>'"
+                  alt="Quantum Neural Cores"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="flex items-center justify-between pt-1">
+                <h4 class="font-display text-sm font-bold text-white">Quantum Neural Cores</h4>
+                <span class="text-[10px] font-mono-code text-sky-300">Q-OS 9</span>
+              </div>
+              <p class="text-xs text-slate-300 leading-relaxed">Room-temperature photonic quantum processors running self-verifying planetary logistics.</p>
+            </div>
+
+            <div class="glass-card rounded-2xl p-4 space-y-2.5">
+              <div class="aspect-[4/3] rounded-xl overflow-hidden border border-white/10">
+                <img
+                  src="Images/orbital-station-2070.jpg"
+                  onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22450%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%230f172a%22/><circle cx=%22300%22 cy=%22225%22 r=%2295%22 fill=%22none%22 stroke=%22%2334d399%22 stroke-width=%224%22/><text x=%2250%25%22 y=%2288%25%22 fill=%22%236ee7b7%22 font-family=%22monospace%22 font-size=%2216%22 text-anchor=%22middle%22>Images/orbital-station-2070.jpg</text></svg>'"
+                  alt="Orbital & Lunar Autonomy"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="flex items-center justify-between pt-1">
+                <h4 class="font-display text-sm font-bold text-white">Orbital &amp; Lunar Autonomy</h4>
+                <span class="text-[10px] font-mono-code text-emerald-300">L1-HUB</span>
+              </div>
+              <p class="text-xs text-slate-300 leading-relaxed">Self-assembling solar stations and lunar helium-3 refineries governed by swarm robotics.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Telemetry Chart & Milestones -->
+        <div class="lg:col-span-5 glass-panel rounded-3xl p-6 flex flex-col justify-between space-y-5">
+          <div>
+            <span class="text-xs font-mono-code uppercase tracking-wider text-sky-300">Projection Metrics</span>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-white mt-0.5">AGI &amp; Clean Energy Growth (2025–2070)</h3>
+            <p class="text-xs text-slate-400 mt-1">Normalized index across global neural compute and renewable fusion output.</p>
+          </div>
+
+          <div class="relative h-64 w-full">
+            <canvas id="growthTelemetryChart"></canvas>
+          </div>
+
+          <div class="glass-card rounded-2xl p-3.5 flex items-center justify-between text-xs">
+            <div class="flex items-center gap-2">
+              <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
+              <span class="text-slate-200">Global Alignment Accord: <strong class="text-emerald-300">99.94% Verified</strong></span>
+            </div>
+            <a href="Documents/" data-route="documents-folder" class="route-trigger text-sky-300 hover:underline font-medium">Audit Docs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VIEW 2: ABOUT.HTML (LINKS DIRECTLY TO IMAGES FOLDER & VIDEOS FOLDER)
+         ====================================================================== -->
+    <section id="view-about" class="view-section space-y-8">
+      <div class="glass-panel rounded-3xl p-6 sm:p-8 lg:p-10 space-y-8">
+        <div class="flex flex-wrap items-start justify-between gap-4 border-b border-white/10 pb-6">
+          <div class="space-y-2 max-w-3xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full badge-glow-violet text-xs font-mono-code">
+              <span>FILE: about.html • MANIFESTO &amp; DIRECTORY HUB</span>
+            </div>
+            <h1 class="font-display text-2xl sm:text-4xl font-extrabold text-white">About <span class="text-gradient-cyber">AI-WorLd-2070</span></h1>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Curated by <strong class="text-white">Jonathan Mugisha</strong> (<span class="font-mono-code text-sky-300">@jonathan.01mugisha</span>), AI-WorLd-2070 chronicles the transformation of human society through ethical artificial general intelligence, glassmorphic spatial interfaces, and autonomous planetary infrastructure.
+            </p>
+          </div>
+
+          <!-- Explicit Folder Links inside About -->
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="Images/" data-route="images-folder" class="route-trigger glass-btn-primary px-4 py-2.5 rounded-xl text-xs font-semibold text-white flex items-center gap-2">
+              <i data-lucide="folder-open" class="w-4 h-4"></i>
+              <span>Go to Images Folder</span>
+            </a>
+            <a href="Videos/" data-route="videos-folder" class="route-trigger glass-pill px-4 py-2.5 rounded-xl text-xs font-semibold text-emerald-200 border-emerald-400/40 flex items-center gap-2">
+              <i data-lucide="film" class="w-4 h-4 text-emerald-300"></i>
+              <span>Go to Videos Folder</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Direct Visual Gateway Cards inside About linking to Images & Videos Folders -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="glass-card rounded-2xl p-6 space-y-4 border border-sky-400/25">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full badge-glow-cyan text-xs font-mono-code">DIRECTORY LINK 01</span>
+              <i data-lucide="image" class="w-5 h-5 text-sky-300"></i>
+            </div>
+            <h2 class="font-display text-xl font-bold text-white">Images Folder Archive</h2>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Inspect high-resolution architectural concepts, quantum core schematics, bio-synthetic labs, and smart city aerials stored in the <code class="text-sky-300">Images/</code> directory.
+            </p>
+            <a href="Images/" data-route="images-folder" class="route-trigger w-full py-3 rounded-xl glass-btn-primary text-xs font-semibold text-white flex items-center justify-center gap-2">
+              <i data-lucide="folder-open" class="w-4 h-4"></i>
+              <span>Open Images Folder Now</span>
+            </a>
+          </div>
+
+          <div class="glass-card rounded-2xl p-6 space-y-4 border border-emerald-400/25">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full badge-glow-emerald text-xs font-mono-code">DIRECTORY LINK 02</span>
+              <i data-lucide="video" class="w-5 h-5 text-emerald-300"></i>
+            </div>
+            <h2 class="font-display text-xl font-bold text-white">Videos Folder Archive</h2>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Stream real-time neural simulations, orbital docking telemetry, and synthetic environment flythroughs housed in the <code class="text-emerald-300">Videos/</code> directory.
+            </p>
+            <a href="Videos/" data-route="videos-folder" class="route-trigger w-full py-3 rounded-xl bg-emerald-500/25 hover:bg-emerald-500/35 border border-emerald-400/45 text-xs font-semibold text-emerald-100 flex items-center justify-center gap-2 transition-all">
+              <i data-lucide="play-circle" class="w-4 h-4"></i>
+              <span>Open Videos Folder Now</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Historical Timeline 2025 -> 2070 -->
+        <div class="space-y-4 pt-2">
+          <h3 class="font-display text-lg font-bold text-white">Chronology of the AI-WorLd-2070 Transition</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="glass-card rounded-2xl p-4 space-y-1.5">
+              <span class="font-display text-sm font-bold text-sky-300">2032 — Neural Mesh 1.0</span>
+              <p class="text-xs text-slate-300 leading-relaxed">Decentralized photonic interconnects link regional research clusters across East Africa, Europe, and Asia.</p>
+            </div>
+            <div class="glass-card rounded-2xl p-4 space-y-1.5">
+              <span class="font-display text-sm font-bold text-violet-300">2045 — Symbiotic Governance</span>
+              <p class="text-xs text-slate-300 leading-relaxed">Transparent constitutional AI systems assist public health, climate resilience, and urban planning.</p>
+            </div>
+            <div class="glass-card rounded-2xl p-4 space-y-1.5">
+              <span class="font-display text-sm font-bold text-emerald-300">2058 — Orbital Foundry Era</span>
+              <p class="text-xs text-slate-300 leading-relaxed">Autonomous space robotics construct gigawatt orbital solar arrays and lunar research stations.</p>
+            </div>
+            <div class="glass-card rounded-2xl p-4 space-y-1.5">
+              <span class="font-display text-sm font-bold text-amber-300">2070 — AI-WorLd-2070</span>
+              <p class="text-xs text-slate-300 leading-relaxed">Full planetary harmony between biological ecosystems, spatial glass interfaces, and quantum intelligence.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VIEW 3: IMAGES FOLDER (Images/)
+         ====================================================================== -->
+    <section id="view-images-folder" class="view-section space-y-6">
+      <div class="glass-panel rounded-3xl p-6 sm:p-8 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full badge-glow-cyan text-xs font-mono-code">DIRECTORY: Images/</span>
+              <span class="text-xs text-slate-400">Linked from Header &amp; About</span>
+            </div>
+            <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-1.5">Images Folder — 2070 Visual Archive</h1>
+          </div>
+
+          <!-- Category Filter Pills -->
+          <div class="flex flex-wrap items-center gap-2" id="imageCategoryFilters">
+            <button type="button" data-img-cat="all" class="img-filter-btn glass-pill active-nav px-3 py-1.5 rounded-xl text-xs font-semibold">All Visuals</button>
+            <button type="button" data-img-cat="Cities" class="img-filter-btn glass-pill px-3 py-1.5 rounded-xl text-xs font-semibold">Cities</button>
+            <button type="button" data-img-cat="Quantum" class="img-filter-btn glass-pill px-3 py-1.5 rounded-xl text-xs font-semibold">Quantum</button>
+            <button type="button" data-img-cat="Space" class="img-filter-btn glass-pill px-3 py-1.5 rounded-xl text-xs font-semibold">Space</button>
+            <button type="button" data-img-cat="Biotech" class="img-filter-btn glass-pill px-3 py-1.5 rounded-xl text-xs font-semibold">Biotech</button>
+          </div>
+        </div>
+
+        <!-- Dynamic Images Grid -->
+        <div id="imagesFolderGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VIEW 4: VIDEOS FOLDER (Videos/)
+         ====================================================================== -->
+    <section id="view-videos-folder" class="view-section space-y-6">
+      <div class="glass-panel rounded-3xl p-6 sm:p-8 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full badge-glow-emerald text-xs font-mono-code">DIRECTORY: Videos/</span>
+              <span class="text-xs text-slate-400">Linked from Header &amp; About</span>
+            </div>
+            <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-1.5">Videos Folder — Holographic Simulation Deck</h1>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-mono-code text-emerald-300 bg-emerald-500/10 border border-emerald-400/30 px-3 py-1.5 rounded-xl">60 FPS Live Neural Canvas</span>
+          </div>
+        </div>
+
+        <!-- Interactive Holographic Simulation Player -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <div class="lg:col-span-8 glass-card rounded-2xl p-4 flex flex-col justify-between space-y-4">
+            <div class="relative rounded-xl overflow-hidden bg-slate-950 border border-white/10 aspect-video">
+              <canvas id="holoVideoCanvas" class="w-full h-full block"></canvas>
+              <div class="absolute top-3 left-3 glass-panel px-3 py-1 rounded-lg text-[11px] font-mono-code text-sky-300 flex items-center gap-2">
+                <span class="live-dot"></span>
+                <span id="activeVideoBadge">Videos/STREAM_01_NEO_SKYLINE_2070.MP4</span>
+              </div>
+              <div class="absolute bottom-3 right-3 glass-panel px-2.5 py-1 rounded-lg text-[11px] font-mono-code text-slate-200" id="videoTimecode">
+                00:14:22:09
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 id="activeVideoTitle" class="font-display text-base sm:text-lg font-bold text-white">Neo-Metropolis Neural Traffic &amp; Drone Grid</h2>
+                <p id="activeVideoDesc" class="text-xs text-slate-300 mt-0.5">Real-time particle flow visualization of autonomous aerial transit corridors in 2070.</p>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" id="toggleVideoPlayBtn" class="glass-btn-primary px-4 py-2 rounded-xl text-xs font-semibold text-white flex items-center gap-1.5">
+                  <i data-lucide="pause" class="w-3.5 h-3.5"></i>
+                  <span>Pause Stream</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Playlist Sidebar -->
+          <div class="lg:col-span-4 glass-card rounded-2xl p-4 space-y-3">
+            <div class="flex items-center justify-between border-b border-white/10 pb-2.5">
+              <span class="text-xs font-mono-code uppercase tracking-wider text-emerald-300">Videos/ Contents (6)</span>
+              <span class="text-[11px] text-slate-400">Select to stream</span>
+            </div>
+            <div id="videosFolderList" class="space-y-2.5 max-h-[380px] overflow-y-auto pr-1"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VIEW 5: DOCUMENTS FOLDER (Documents/)
+         ====================================================================== -->
+    <section id="view-documents-folder" class="view-section space-y-6">
+      <div class="glass-panel rounded-3xl p-6 sm:p-8 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5">
+          <div>
+            <span class="px-2.5 py-0.5 rounded-full badge-glow-amber text-xs font-mono-code">DIRECTORY: Documents/</span>
+            <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-1.5">Documents Folder — Research &amp; Treaties</h1>
+          </div>
+          <p class="text-xs text-slate-300 max-w-md">Read or download full AI-WorLd-2070 specifications, architectural charters, and governance blueprints.</p>
+        </div>
+
+        <div id="documentsFolderGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VIEW 6: PRIVACY.HTML
+         ====================================================================== -->
+    <section id="view-privacy" class="view-section space-y-6">
+      <div class="glass-panel rounded-3xl p-6 sm:p-8 lg:p-10 space-y-6">
+        <div class="border-b border-white/10 pb-5">
+          <span class="px-3 py-1 rounded-full badge-glow-cyan text-xs font-mono-code">FILE: privacy.html</span>
+          <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-2">Privacy &amp; Neural Data Sovereignty Policy</h1>
+          <p class="text-xs text-slate-400 mt-1">Effective Epoch: 2070-01-01 • Zero-Knowledge Glassmorphism Architecture</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-xs sm:text-sm text-slate-300 leading-relaxed">
+          <div class="glass-card rounded-2xl p-5 space-y-2">
+            <h2 class="font-display text-base font-bold text-sky-300">1. Local-First Cognitive Privacy</h2>
+            <p>All search queries typed into the AI-WorLd-2070 automatic search bar are processed instantaneously inside your local browser session. Zero telemetry or keystroke logs are transmitted to external brokers.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-5 space-y-2">
+            <h2 class="font-display text-base font-bold text-violet-300">2. Encrypted Communication Channels</h2>
+            <p>Direct outreach via our official WhatsApp line (<span class="font-mono-code text-white">0770722169</span>) or TikTok profile (<span class="font-mono-code text-white">@jonathan.01mugisha</span>) uses end-to-end platform encryption governed strictly by your consent.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-5 space-y-2">
+            <h2 class="font-display text-base font-bold text-emerald-300">3. Media &amp; Document Integrity</h2>
+            <p>Assets in the <code class="text-sky-300">Images/</code>, <code class="text-emerald-300">Videos/</code>, and <code class="text-amber-300">Documents/</code> folders carry cryptographic provenance signatures ensuring authentic 2070 archival lineage.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-5 space-y-2">
+            <h2 class="font-display text-base font-bold text-amber-300">4. User Control &amp; Erasure</h2>
+            <p>You retain full sovereignty over any contact inquiry submitted through <code class="text-rose-300">contact.html</code> and may request immediate deletion at any time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VIEW 7: CONTACT.HTML
+         ====================================================================== -->
+    <section id="view-contact" class="view-section space-y-6">
+      <div class="glass-panel rounded-3xl p-6 sm:p-8 lg:p-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-5 space-y-5">
+            <span class="px-3 py-1 rounded-full badge-glow-violet text-xs font-mono-code">FILE: contact.html</span>
+            <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-white">Connect with <span class="text-gradient-cyber">AI-WorLd-2070</span></h1>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Reach out directly to <strong class="text-white">Jonathan Mugisha</strong> for AI-WorLd-2070 collaborations, media licensing, or futuristic web engineering.
+            </p>
+
+            <div class="space-y-3 pt-2">
+              <a href="https://www.tiktok.com/@jonathan.01mugisha" target="_blank" rel="noopener noreferrer" class="glass-btn-social glass-btn-tiktok w-full p-4 rounded-2xl flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <div class="p-2.5 rounded-xl bg-rose-500/20 border border-rose-400/35 text-rose-300">
+                    <i data-lucide="music-2" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <div class="text-xs font-semibold text-white">TikTok Official Channel</div>
+                    <div class="text-xs font-mono-code text-rose-300">@jonathan.01mugisha</div>
+                  </div>
+                </div>
+                <i data-lucide="external-link" class="w-4 h-4 text-slate-400"></i>
+              </a>
+
+              <a href="https://wa.me/256770722169" target="_blank" rel="noopener noreferrer" class="glass-btn-social glass-btn-whatsapp w-full p-4 rounded-2xl flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <div class="p-2.5 rounded-xl bg-emerald-500/20 border border-emerald-400/35 text-emerald-300">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <div class="text-xs font-semibold text-white">WhatsApp Direct Line</div>
+                    <div class="text-xs font-mono-code text-emerald-300">0770722169 (+256 770 722 169)</div>
+                  </div>
+                </div>
+                <i data-lucide="external-link" class="w-4 h-4 text-slate-400"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 glass-card rounded-2xl p-6">
+            <form id="contactDispatchForm" class="space-y-4">
+              <h2 class="font-display text-lg font-bold text-white">Transmit Neural Dispatch</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="senderName" class="block text-xs font-medium text-slate-300 mb-1.5">Full Name</label>
+                  <input type="text" id="senderName" required placeholder="e.g. Amina K." class="glass-input w-full px-3.5 py-2.5 rounded-xl text-xs sm:text-sm text-white placeholder-slate-500" />
+                </div>
+                <div>
+                  <label for="senderEmail" class="block text-xs font-medium text-slate-300 mb-1.5">Return Signal (Email or Phone)</label>
+                  <input type="text" id="senderEmail" required placeholder="you@domain.com" class="glass-input w-full px-3.5 py-2.5 rounded-xl text-xs sm:text-sm text-white placeholder-slate-500" />
+                </div>
+              </div>
+              <div>
+                <label for="senderTopic" class="block text-xs font-medium text-slate-300 mb-1.5">Target Directory / Subject</label>
+                <select id="senderTopic" class="glass-input w-full px-3.5 py-2.5 rounded-xl text-xs sm:text-sm text-white">
+                  <option value="General Inquiry">General Inquiry — AI-WorLd-2070</option>
+                  <option value="Images Folder Request">Images Folder Asset Request</option>
+                  <option value="Videos Folder Collaboration">Videos Folder Collaboration</option>
+                  <option value="Documents & Whitepapers">Documents &amp; Whitepapers</option>
+                </select>
+              </div>
+              <div>
+                <label for="senderMessage" class="block text-xs font-medium text-slate-300 mb-1.5">Message Payload</label>
+                <textarea id="senderMessage" rows="4" required placeholder="Write your message for Jonathan Mugisha..." class="glass-input w-full px-3.5 py-2.5 rounded-xl text-xs sm:text-sm text-white placeholder-slate-500"></textarea>
+              </div>
+              <button type="submit" class="glass-btn-primary w-full py-3 rounded-xl text-xs sm:text-sm font-semibold text-white flex items-center justify-center gap-2">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Send Transmission</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       GLASSMORPHISM FOOTER WITH BUTTON LINKS TO TIKTOK, WHATSAPP,
+       about.html, privacy.html, contact.html, AND Documents FOLDER
+       ======================================================================== -->
+  <footer class="relative z-10 mt-16 border-t border-white/15 bg-slate-950/75 backdrop-blur-2xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Brand Column -->
+        <div class="lg:col-span-4 space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="p-2 rounded-xl bg-sky-500/20 border border-sky-400/35 text-sky-300">
+              <i data-lucide="cpu" class="w-5 h-5"></i>
+            </div>
+            <span class="font-display text-lg font-extrabold text-gradient-cyber">AI-WorLd-2070</span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Next-generation glassmorphic portal exploring artificial superintelligence, orbital civilization, and curated digital media archives.
+          </p>
+          <p class="text-[11px] font-mono-code text-slate-400">
+            Architect: <span class="text-slate-200">Jonathan Mugisha</span>
+          </p>
+        </div>
+
+        <!-- Required Social & Direct Contact Button Links -->
+        <div class="lg:col-span-4 space-y-3">
+          <h3 class="text-xs font-mono-code uppercase tracking-wider text-sky-300">Direct Social &amp; Messaging</h3>
+          <div class="flex flex-wrap gap-3">
+            <!-- TikTok Button Link (jonathan.01mugisha) -->
+            <a
+              href="https://www.tiktok.com/@jonathan.01mugisha"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok account jonathan.01mugisha"
+              class="glass-btn-social glass-btn-tiktok px-4 py-2.5 rounded-xl text-xs font-semibold text-white flex items-center gap-2.5"
+            >
+              <span class="flex h-6 w-6 items-center justify-center rounded-lg bg-rose-500/25 border border-rose-400/40 text-rose-300">
+                <i data-lucide="music-2" class="w-3.5 h-3.5"></i>
+              </span>
+              <div class="text-left">
+                <div class="leading-none">TikTok</div>
+                <div class="text-[10px] font-mono-code text-rose-300 mt-0.5">jonathan.01mugisha</div>
+              </div>
+            </a>
+
+            <!-- WhatsApp Button Link (0770722169) -->
+            <a
+              href="https://wa.me/256770722169"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp account 0770722169"
+              class="glass-btn-social glass-btn-whatsapp px-4 py-2.5 rounded-xl text-xs font-semibold text-white flex items-center gap-2.5"
+            >
+              <span class="flex h-6 w-6 items-center justify-center rounded-lg bg-emerald-500/25 border border-emerald-400/40 text-emerald-300">
+                <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+              </span>
+              <div class="text-left">
+                <div class="leading-none">WhatsApp</div>
+                <div class="text-[10px] font-mono-code text-emerald-300 mt-0.5">0770722169</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Required Page & Documents Folder Button Links -->
+        <div class="lg:col-span-4 space-y-3">
+          <h3 class="text-xs font-mono-code uppercase tracking-wider text-violet-300">Pages &amp; Archive Folders</h3>
+          <div class="flex flex-wrap gap-2.5">
+            <a href="about.html" data-route="about" class="route-trigger glass-btn-social px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-100 flex items-center gap-1.5">
+              <i data-lucide="info" class="w-3.5 h-3.5 text-violet-300"></i>
+              <span>about.html</span>
+            </a>
+
+            <a href="privacy.html" data-route="privacy" class="route-trigger glass-btn-social px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-100 flex items-center gap-1.5">
+              <i data-lucide="shield" class="w-3.5 h-3.5 text-sky-300"></i>
+              <span>privacy.html</span>
+            </a>
+
+            <a href="contact.html" data-route="contact" class="route-trigger glass-btn-social px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-100 flex items-center gap-1.5">
+              <i data-lucide="mail" class="w-3.5 h-3.5 text-rose-300"></i>
+              <span>contact.html</span>
+            </a>
+
+            <a href="Documents/" data-route="documents-folder" class="route-trigger glass-btn-social px-3.5 py-2 rounded-xl text-xs font-semibold text-amber-200 border-amber-400/35 flex items-center gap-1.5">
+              <i data-lucide="folder-archive" class="w-3.5 h-3.5 text-amber-300"></i>
+              <span>Documents Folder</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright & Directory Bar -->
+      <div class="pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-[11px] text-slate-400">
+        <p>© 2070 AI-WorLd-2070 • Engineered by Jonathan Mugisha (@jonathan.01mugisha). All Neural Rights Reserved.</p>
+        <div class="flex flex-wrap items-center gap-3 font-mono-code">
+          <a href="Images/" data-route="images-folder" class="route-trigger hover:text-sky-300 transition-colors">Images/</a>
+          <span>|</span>
+          <a href="Videos/" data-route="videos-folder" class="route-trigger hover:text-emerald-300 transition-colors">Videos/</a>
+          <span>|</span>
+          <a href="Documents/" data-route="documents-folder" class="route-trigger hover:text-amber-300 transition-colors">Documents/</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       GLASSMORPHISM MODAL FOR IMAGE LIGHTBOX & DOCUMENT READER
+       ======================================================================== -->
+  <div id="glassInspectorModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-xl">
+    <div class="glass-panel-elevated rounded-3xl max-w-2xl w-full p-6 space-y-4 border border-sky-400/30 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-white/10 pb-3">
+        <div class="flex items-center gap-2">
+          <span id="modalBadge" class="px-2.5 py-0.5 rounded-full badge-glow-cyan text-[11px] font-mono-code">ASSET</span>
+          <h3 id="modalTitle" class="font-display text-base sm:text-lg font-bold text-white">Asset Title</h3>
+        </div>
+        <button type="button" id="closeModalBtn" class="p-1.5 rounded-xl glass-pill text-slate-300 hover:text-white">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="modalBody" class="space-y-4 text-xs sm:text-sm text-slate-300"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Banner -->
+  <div id="glassToast" class="hidden fixed bottom-5 right-5 z-50 glass-panel-elevated px-4 py-3 rounded-2xl border border-emerald-400/40 text-xs text-white shadow-2xl flex items-center gap-2.5">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+    <span id="glassToastText">Action completed.</span>
+  </div>
+
+  <!-- ========================================================================
+       JAVASCRIPT APPLICATION ENGINE (ROUTING, AUTO-SEARCH, FOLDERS, SIMULATOR)
+       ======================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // ----------------------------------------------------------------------
+      // 1. STRUCTURED DATA REPOSITORIES (IMAGES, VIDEOS, DOCUMENTS, PAGES)
+      // ----------------------------------------------------------------------
+      const IMAGES_REPOSITORY = [
+        {
+          id: 'img-01',
+          title: 'Neo-Kampala & Orbital Spire 2070',
+          folder: 'Images',
+          category: 'Cities',
+          resolution: '7680 × 4320 (8K)',
+          src: 'Images/neo-kampala-2070.jpg',
+          summary: 'Multi-tiered glass arcology towers linked by skybridges and autonomous aerial corridors.'
+        },
+        {
+          id: 'img-02',
+          title: 'Photonic Quantum Core Chamber',
+          folder: 'Images',
+          category: 'Quantum',
+          resolution: '8192 × 6144 (8K)',
+          src: 'Images/quantum-core-2070.jpg',
+          summary: 'Zero-decoherence optical processor core suspended inside a magnetic glass containment field.'
+        },
+        {
+          id: 'img-03',
+          title: 'Cislunar Ring Station & He-3 Base',
+          folder: 'Images',
+          category: 'Space',
+          resolution: '7680 × 5760 (8K)',
+          src: 'Images/orbital-station-2070.jpg',
+          summary: 'Autonomous lunar mining domes and rotating orbital habitat powered by beamed solar energy.'
+        },
+        {
+          id: 'img-04',
+          title: 'Synthetic Bio-Regeneration Lab',
+          folder: 'Images',
+          category: 'Biotech',
+          resolution: '7680 × 5760 (8K)',
+          src: 'Images/biotech-lab-2070.jpg',
+          summary: 'Holographic genome synthesis and cellular longevity chamber monitored by surgical robotics.'
+        },
+        {
+          id: 'img-05',
+          title: 'Equatorial Solar-Neural Canopy',
+          folder: 'Images',
+          category: 'Cities',
+          resolution: '6400 × 4800 (6K)',
+          src: 'Images/solar-canopy-2070.jpg',
+          summary: 'Atmospheric carbon-capture spires integrated with high-speed maglev transit rings.'
+        },
+        {
+          id: 'img-06',
+          title: 'Entanglement Relay Matrix v9',
+          folder: 'Images',
+          category: 'Quantum',
+          resolution: '6400 × 4800 (6K)',
+          src: 'Images/entanglement-relay-2070.jpg',
+          summary: 'Intercontinental quantum key distribution node achieving sub-millisecond global sync.'
+        },
+        {
+          id: 'img-07',
+          title: 'Autonomous Deep-Space Dockyard',
+          folder: 'Images',
+          category: 'Space',
+          resolution: '7680 × 5760 (8K)',
+          src: 'Images/space-dockyard-2070.jpg',
+          summary: 'Swarm-assembled fusion freighters preparing for outer-system resource expeditions.'
+        },
+        {
+          id: 'img-08',
+          title: 'Neuro-Prosthetic Calibration Suite',
+          folder: 'Images',
+          category: 'Biotech',
+          resolution: '6400 × 4800 (6K)',
+          src: 'Images/neuro-suite-2070.jpg',
+          summary: 'Non-invasive cortical interface testing bay inside the 2070 Medical Bio-Hub.'
+        }
+      ];
+
+      const VIDEOS_REPOSITORY = [
+        {
+          id: 'vid-01',
+          code: 'Videos/STREAM_01_NEO_SKYLINE_2070.MP4',
+          title: 'Neo-Metropolis Neural Traffic & Drone Grid',
+          duration: '04:18',
+          mode: 'particles',
+          colorA: '#38bdf8',
+          colorB: '#a78bfa',
+          description: 'Real-time particle flow visualization of autonomous aerial transit corridors in 2070.'
+        },
+        {
+          id: 'vid-02',
+          code: 'Videos/STREAM_02_QUANTUM_CORE_PULSE.MP4',
+          title: 'Photonic Qubit Resonance Simulation',
+          duration: '06:42',
+          mode: 'waves',
+          colorA: '#818cf8',
+          colorB: '#34d399',
+          description: 'Harmonic interference patterns inside an 84-ZettaFLOPS room-temperature quantum core.'
+        },
+        {
+          id: 'vid-03',
+          code: 'Videos/STREAM_03_ORBITAL_RING_TELEMETRY.MP4',
+          title: 'Cislunar Orbital Habitat Docking Telemetry',
+          duration: '05:10',
+          mode: 'orbital',
+          colorA: '#34d399',
+          colorB: '#38bdf8',
+          description: 'Live orbital trajectory tracking for autonomous supply shuttles at Lagrange Point L1.'
+        },
+        {
+          id: 'vid-04',
+          code: 'Videos/STREAM_04_BIO_HELIX_SYNTHESIS.MP4',
+          title: 'Synthetic DNA Folding & Longevity Scan',
+          duration: '03:55',
+          mode: 'helix',
+          colorA: '#f472b6',
+          colorB: '#38bdf8',
+          description: 'Real-time protein folding simulation guided by self-supervised medical superintelligence.'
+        },
+        {
+          id: 'vid-05',
+          code: 'Videos/STREAM_05_CLIMATE_RESTORE_GRID.MP4',
+          title: 'Planetary Atmospheric Carbon Reversal',
+          duration: '07:20',
+          mode: 'waves',
+          colorA: '#34d399',
+          colorB: '#fbbf24',
+          description: 'Global sensor telemetry showing pre-industrial CO2 stabilization across 1,420 smart cities.'
+        },
+        {
+          id: 'vid-06',
+          code: 'Videos/STREAM_06_JONATHAN_2070_KEYNOTE.MP4',
+          title: 'AI-WorLd-2070 Architectural Overview',
+          duration: '09:05',
+          mode: 'particles',
+          colorA: '#c084fc',
+          colorB: '#38bdf8',
+          description: 'Curated visual walkthrough of AI-WorLd-2070 interfaces, governance, and media folders.'
+        }
+      ];
+
+      const DOCUMENTS_REPOSITORY = [
+        {
+          id: 'doc-01',
+          filename: 'AI-WorLd-2070_Master_Charter.pdf',
+          title: 'AI-WorLd-2070 Master Civilization Charter',
+          size: '4.8 MB',
+          pages: '64 Pages',
+          tag: 'Governance',
+          summary: 'Foundational framework detailing human-AI alignment treaties, open compute access, and ethical oversight.'
+        },
+        {
+          id: 'doc-02',
+          filename: 'Photonic_Quantum_Architecture_v9.pdf',
+          title: 'Photonic Quantum Compute Architecture v9',
+          size: '7.2 MB',
+          pages: '92 Pages',
+          tag: 'Engineering',
+          summary: 'Technical specification for room-temperature optical neural processors and zero-latency mesh routing.'
+        },
+        {
+          id: 'doc-03',
+          filename: 'Glassmorphism_Spatial_UI_Spec.pdf',
+          title: 'Spatial Glassmorphism Interface Standard',
+          size: '3.1 MB',
+          pages: '38 Pages',
+          tag: 'Design Spec',
+          summary: 'Ergonomic contrast, translucent layering, and adaptive neural HUD guidelines for 2070 displays.'
+        },
+        {
+          id: 'doc-04',
+          filename: 'Cislunar_Autonomous_Logistics_2070.pdf',
+          title: 'Cislunar Autonomous Logistics Protocol',
+          size: '5.6 MB',
+          pages: '51 Pages',
+          tag: 'Aerospace',
+          summary: 'Swarm robotics coordination manual for orbital solar arrays and lunar helium-3 extraction bases.'
+        },
+        {
+          id: 'doc-05',
+          filename: 'BioSynthetic_Longevity_Ethics.pdf',
+          title: 'Bio-Synthetic Longevity & Safety Accord',
+          size: '2.9 MB',
+          pages: '29 Pages',
+          tag: 'Biotech',
+          summary: 'Clinical validation standards for AI-designed cellular repair therapies and neural prosthetics.'
+        },
+        {
+          id: 'doc-06',
+          filename: 'Neural_Data_Privacy_Manifesto.pdf',
+          title: 'Zero-Knowledge Neural Privacy Manifesto',
+          size: '1.9 MB',
+          pages: '22 Pages',
+          tag: 'Privacy',
+          summary: 'Cryptographic guarantees protecting individual cognitive telemetry and local-first search indexes.'
+        }
+      ];
+
+      // Unified search index across pages, folders, images, videos, and documents
+      const UNIFIED_SEARCH_INDEX = [
+        { type: 'Page', title: 'About AI-WorLd-2070 (about.html)', route: 'about', badge: 'about.html', keywords: 'about manifesto timeline mission jonathan mugisha' },
+        { type: 'Folder', title: 'Images Folder (Images/)', route: 'images-folder', badge: 'Images/', keywords: 'images folder gallery renders photos pictures' },
+        { type: 'Folder', title: 'Videos Folder (Videos/)', route: 'videos-folder', badge: 'Videos/', keywords: 'videos folder streams simulation hologram clips' },
+        { type: 'Folder', title: 'Documents Folder (Documents/)', route: 'documents-folder', badge: 'Documents/', keywords: 'documents folder whitepapers pdf treaties specs' },
+        { type: 'Page', title: 'Privacy Policy (privacy.html)', route: 'privacy', badge: 'privacy.html', keywords: 'privacy policy data sovereignty encryption' },
+        { type: 'Page', title: 'Contact & Socials (contact.html)', route: 'contact', badge: 'contact.html', keywords: 'contact tiktok jonathan.01mugisha whatsapp 0770722169' },
+        ...IMAGES_REPOSITORY.map((img) => ({
+          type: 'Image',
+          title: img.title,
+          route: 'images-folder',
+          badge: img.category,
+          keywords: `${img.title} ${img.category} ${img.summary} image photo`
+        })),
+        ...VIDEOS_REPOSITORY.map((vid) => ({
+          type: 'Video',
+          title: vid.title,
+          route: 'videos-folder',
+          badge: vid.duration,
+          videoId: vid.id,
+          keywords: `${vid.title} ${vid.description} ${vid.code} video stream`
+        })),
+        ...DOCUMENTS_REPOSITORY.map((doc) => ({
+          type: 'Document',
+          title: doc.title,
+          route: 'documents-folder',
+          badge: doc.tag,
+          keywords: `${doc.title} ${doc.filename} ${doc.summary} document pdf`
+        }))
+      ];
+
+      // ----------------------------------------------------------------------
+      // 2. NAVIGATION & ROUTING ENGINE
+      // ----------------------------------------------------------------------
+      const ROUTE_LABELS = {
+        'home': 'Overview',
+        'about': 'about.html (About AI-WorLd-2070)',
+        'images-folder': 'Images Folder (Images/)',
+        'videos-folder': 'Videos Folder (Videos/)',
+        'documents-folder': 'Documents Folder (Documents/)',
+        'privacy': 'privacy.html (Privacy Policy)',
+        'contact': 'contact.html (Contact & Socials)'
+      };
+
+      function navigateToRoute(route) {
+        if (!ROUTE_LABELS[route]) route = 'home';
+
+        document.querySelectorAll('.view-section').forEach((sec) => {
+          sec.classList.remove('active-view');
+        });
+        const targetSection = document.getElementById(`view-${route}`);
+        if (targetSection) {
+          targetSection.classList.add('active-view');
+        }
+
+        document.querySelectorAll('.route-trigger').forEach((btn) => {
+          if (btn.dataset.route === route) {
+            btn.classList.add('active-nav');
+          } else {
+            btn.classList.remove('active-nav');
+          }
+        });
+
+        const breadcrumb = document.getElementById('activeBreadcrumbLabel');
+        if (breadcrumb) {
+          breadcrumb.textContent = ROUTE_LABELS[route];
+        }
+
+        const mobileDrawer = document.getElementById('mobileNavDrawer');
+        if (mobileDrawer) mobileDrawer.classList.add('hidden');
+        closeAboutDropdown();
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      document.querySelectorAll('.route-trigger').forEach((trigger) => {
+        trigger.addEventListener('click', (e) => {
+          const route = trigger.dataset.route;
+          if (route) {
+            e.preventDefault();
+            navigateToRoute(route);
+          }
+        });
+      });
+
+      // About Dropdown Controls
+      const aboutDropdownBtn = document.getElementById('aboutNavDropdownBtn');
+      const aboutDropdownMenu = document.getElementById('aboutNavDropdownMenu');
+      const aboutChevron = document.getElementById('aboutChevronIcon');
+
+      function closeAboutDropdown() {
+        if (aboutDropdownMenu) aboutDropdownMenu.classList.add('hidden');
+        if (aboutDropdownBtn) aboutDropdownBtn.setAttribute('aria-expanded', 'false');
+        if (aboutChevron) aboutChevron.style.transform = 'rotate(0deg)';
+      }
+
+      if (aboutDropdownBtn && aboutDropdownMenu) {
+        aboutDropdownBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const isHidden = aboutDropdownMenu.classList.contains('hidden');
+          if (isHidden) {
+            aboutDropdownMenu.classList.remove('hidden');
+            aboutDropdownBtn.setAttribute('aria-expanded', 'true');
+            if (aboutChevron) aboutChevron.style.transform = 'rotate(180deg)';
+          } else {
+            closeAboutDropdown();
+          }
+        });
+      }
+
+      // Mobile Navigation Drawer Toggle
+      const mobileNavToggle = document.getElementById('mobileNavToggle');
+      const mobileNavDrawer = document.getElementById('mobileNavDrawer');
+      if (mobileNavToggle && mobileNavDrawer) {
+        mobileNavToggle.addEventListener('click', () => {
+          mobileNavDrawer.classList.toggle('hidden');
+        });
+      }
+
+      // ----------------------------------------------------------------------
+      // 3. AUTOMATIC INSTANT SEARCH BAR ENGINE
+      // ----------------------------------------------------------------------
+      const searchInput = document.getElementById('automaticSearchInput');
+      const searchResultsBox = document.getElementById('automaticSearchResults');
+      const searchResultsList = document.getElementById('searchResultsList');
+      const searchMatchCounter = document.getElementById('searchMatchCounter');
+      const clearSearchBtn = document.getElementById('clearSearchBtn');
+      const viewAllSearchBtn = document.getElementById('viewAllSearchMatchesBtn');
+      let topSearchRoute = 'images-folder';
+
+      function executeAutomaticSearch(rawQuery) {
+        const query = rawQuery.trim().toLowerCase();
+        if (!query) {
+          searchResultsBox.classList.add('hidden');
+          clearSearchBtn.classList.add('hidden');
+          return;
+        }
+
+        clearSearchBtn.classList.remove('hidden');
+        const matches = UNIFIED_SEARCH_INDEX.filter((item) =>
+          item.title.toLowerCase().includes(query) ||
+          item.keywords.toLowerCase().includes(query) ||
+          item.type.toLowerCase().includes(query)
+        );
+
+        searchMatchCounter.textContent = `${matches.length} match${matches.length === 1 ? '' : 'es'}`;
+
+        if (matches.length === 0) {
+          searchResultsList.innerHTML = `
+            <div class="p-4 text-center text-xs text-slate-400">
+              No neural records matched "<span class="text-white font-semibold">${escapeHtml(rawQuery)}</span>". Try searching <span class="text-sky-300">Images</span>, <span class="text-emerald-300">Videos</span>, <span class="text-amber-300">Quantum</span>, or <span class="text-violet-300">Documents</span>.
+            </div>
+          `;
+        } else {
+          topSearchRoute = matches[0].route;
+          searchResultsList.innerHTML = matches.slice(0, 8).map((item) => `
+            <button type="button" data-search-route="${item.route}" data-video-id="${item.videoId || ''}" class="search-hit-item w-full flex items-center justify-between gap-3 px-3 py-2.5 rounded-xl hover:bg-white/10 transition-colors text-left">
+              <div class="min-w-0">
+                <div class="flex items-center gap-2">
+                  <span class="text-[10px] font-mono-code uppercase px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300">${item.type}</span>
+                  <span class="text-xs font-semibold text-white truncate">${escapeHtml(item.title)}</span>
+                </div>
+              </div>
+              <span class="text-[10px] font-mono-code text-slate-400 shrink-0">${escapeHtml(item.badge)}</span>
+            </button>
+          `).join('');
+
+          searchResultsList.querySelectorAll('.search-hit-item').forEach((hit) => {
+            hit.addEventListener('click', () => {
+              const targetRoute = hit.dataset.searchRoute;
+              const videoId = hit.dataset.videoId;
+              searchResultsBox.classList.add('hidden');
+              navigateToRoute(targetRoute);
+              if (videoId) {
+                selectVideoStream(videoId);
+              }
+            });
+          });
+        }
+
+        searchResultsBox.classList.remove('hidden');
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          executeAutomaticSearch(e.target.value);
+        });
+
+        searchInput.addEventListener('focus', (e) => {
+          if (e.target.value.trim()) {
+            executeAutomaticSearch(e.target.value);
+          }
+        });
+      }
+
+      if (clearSearchBtn) {
+        clearSearchBtn.addEventListener('click', () => {
+          searchInput.value = '';
+          searchResultsBox.classList.add('hidden');
+          clearSearchBtn.classList.add('hidden');
+          searchInput.focus();
+        });
+      }
+
+      if (viewAllSearchBtn) {
+        viewAllSearchBtn.addEventListener('click', () => {
+          searchResultsBox.classList.add('hidden');
+          navigateToRoute(topSearchRoute);
+        });
+      }
+
+      // Keyboard shortcut '/' focuses automatic search bar
+      document.addEventListener('keydown', (e) => {
+        if (e.key === '/' && document.activeElement !== searchInput && !['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
+          e.preventDefault();
+          searchInput.focus();
+        } else if (e.key === 'Escape') {
+          searchResultsBox.classList.add('hidden');
+          closeAboutDropdown();
+          closeInspectorModal();
+        }
+      });
+
+      document.addEventListener('click', (e) => {
+        const searchWrapper = document.getElementById('globalSearchWrapper');
+        if (searchWrapper && !searchWrapper.contains(e.target)) {
+          searchResultsBox.classList.add('hidden');
+        }
+        const aboutWrapper = document.getElementById('aboutNavDropdownWrapper');
+        if (aboutWrapper && !aboutWrapper.contains(e.target)) {
+          closeAboutDropdown();
+        }
+      });
+
+      // ----------------------------------------------------------------------
+      // 4. IMAGES FOLDER RENDERING & LIGHTBOX INSPECTOR
+      // ----------------------------------------------------------------------
+      const imagesGrid = document.getElementById('imagesFolderGrid');
+
+      function createFallbackArt(label) {
+        return `data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#030712"/><stop offset="50%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e1b4b"/></linearGradient></defs><rect width="100%" height="100%" fill="url(#bg)"/><circle cx="300" cy="200" r="78" fill="none" stroke="#38bdf8" stroke-width="2.5"/><text x="50%" y="85%" fill="#7dd3fc" font-family="monospace" font-size="15" text-anchor="middle">${encodeURIComponent(label)}</text></svg>`;
+      }
+
+      function renderImagesFolder(categoryFilter = 'all') {
+        if (!imagesGrid) return;
+        const filtered = categoryFilter === 'all'
+          ? IMAGES_REPOSITORY
+          : IMAGES_REPOSITORY.filter((img) => img.category === categoryFilter);
+
+        imagesGrid.innerHTML = filtered.map((img) => `
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between group">
+            <div>
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-900">
+                <img src="${img.src}" onerror="this.src='${createFallbackArt(img.src)}'" alt="${escapeHtml(img.title)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full glass-panel text-[10px] font-mono-code text-sky-300">${escapeHtml(img.category)}</span>
+              </div>
+              <div class="p-4 space-y-1.5">
+                <h3 class="font-display text-sm font-bold text-white leading-snug">${escapeHtml(img.title)}</h3>
+                <p class="text-[11px] font-mono-code text-slate-400">${escapeHtml(img.resolution)}</p>
+                <p class="text-xs text-slate-300 leading-relaxed pt-1">${escapeHtml(img.summary)}</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-inspect-img="${img.id}" class="inspect-img-btn w-full py-2 rounded-xl glass-pill text-xs font-semibold text-sky-200 flex items-center justify-center gap-1.5">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                <span>Open High-Res View</span>
+              </button>
+            </div>
+          </div>
+        `).join('');
+
+        imagesGrid.querySelectorAll('.inspect-img-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const found = IMAGES_REPOSITORY.find((i) => i.id === btn.dataset.inspectImg);
+            if (found) {
+              openInspectorModal(
+                `Images Folder • ${found.category}`,
+                found.title,
+                `
+                  <div class="rounded-2xl overflow-hidden border border-white/15">
+                    <img src="${found.src}" onerror="this.src='${createFallbackArt(found.src)}'" alt="${escapeHtml(found.title)}" class="w-full max-h-80 object-cover" />
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono-code text-sky-300">
+                    <span>Path: ${escapeHtml(found.src)}</span>
+                    <span>Resolution: ${escapeHtml(found.resolution)}</span>
+                  </div>
+                  <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">${escapeHtml(found.summary)}</p>
+                `
+              );
+            }
+          });
+        });
+
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      document.querySelectorAll('.img-filter-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.img-filter-btn').forEach((b) => b.classList.remove('active-nav'));
+          btn.classList.add('active-nav');
+          renderImagesFolder(btn.dataset.imgCat);
+        });
+      });
+
+      // ----------------------------------------------------------------------
+      // 5. VIDEOS FOLDER PLAYLIST & HOLOGRAPHIC CANVAS STREAM ENGINE
+      // ----------------------------------------------------------------------
+      const videosListEl = document.getElementById('videosFolderList');
+      const holoCanvas = document.getElementById('holoVideoCanvas');
+      const activeVideoBadge = document.getElementById('activeVideoBadge');
+      const activeVideoTitle = document.getElementById('activeVideoTitle');
+      const activeVideoDesc = document.getElementById('activeVideoDesc');
+      const videoTimecode = document.getElementById('videoTimecode');
+      const toggleVideoPlayBtn = document.getElementById('toggleVideoPlayBtn');
+
+      let activeVideo = VIDEOS_REPOSITORY[0];
+      let isVideoPlaying = true;
+      let animFrameId = null;
+      let streamTick = 0;
+
+      function renderVideosPlaylist() {
+        if (!videosListEl) return;
+        videosListEl.innerHTML = VIDEOS_REPOSITORY.map((vid) => {
+          const isSelected = vid.id === activeVideo.id;
+          return `
+            <button type="button" data-select-vid="${vid.id}" class="video-playlist-btn w-full p-3 rounded-xl text-left transition-all border ${isSelected ? 'bg-emerald-500/20 border-emerald-400/50 shadow-lg' : 'bg-white/5 border-white/10 hover:bg-white/10'}">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[10px] font-mono-code ${isSelected ? 'text-emerald-300' : 'text-slate-400'}">${escapeHtml(vid.code)}</span>
+                <span class="text-[10px] font-mono-code px-1.5 py-0.5 rounded bg-slate-950/60 text-slate-300">${escapeHtml(vid.duration)}</span>
+              </div>
+              <div class="text-xs font-semibold text-white mt-1">${escapeHtml(vid.title)}</div>
+            </button>
+          `;
+        }).join('');
+
+        videosListEl.querySelectorAll('.video-playlist-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            selectVideoStream(btn.dataset.selectVid);
+          });
+        });
+      }
+
+      function selectVideoStream(videoId) {
+        const found = VIDEOS_REPOSITORY.find((v) => v.id === videoId);
+        if (!found) return;
+        activeVideo = found;
+        if (activeVideoBadge) activeVideoBadge.textContent = found.code;
+        if (activeVideoTitle) activeVideoTitle.textContent = found.title;
+        if (activeVideoDesc) activeVideoDesc.textContent = found.description;
+        isVideoPlaying = true;
+        updatePlayButtonUI();
+        renderVideosPlaylist();
+      }
+
+      function updatePlayButtonUI() {
+        if (!toggleVideoPlayBtn) return;
+        toggleVideoPlayBtn.innerHTML = isVideoPlaying
+          ? `<i data-lucide="pause" class="w-3.5 h-3.5"></i><span>Pause Stream</span>`
+          : `<i data-lucide="play" class="w-3.5 h-3.5"></i><span>Resume Stream</span>`;
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      if (toggleVideoPlayBtn) {
+        toggleVideoPlayBtn.addEventListener('click', () => {
+          isVideoPlaying = !isVideoPlaying;
+          updatePlayButtonUI();
+        });
+      }
+
+      function startHoloStreamLoop() {
+        if (!holoCanvas) return;
+        const ctx = holoCanvas.getContext('2d');
+        if (animFrameId) cancelAnimationFrame(animFrameId);
+
+        function resizeHoloCanvas() {
+          const rect = holoCanvas.parentElement.getBoundingClientRect();
+          if (rect.width > 0 && rect.height > 0) {
+            holoCanvas.width = Math.floor(rect.width);
+            holoCanvas.height = Math.floor(rect.height);
+          }
+        }
+
+        resizeHoloCanvas();
+        window.addEventListener('resize', resizeHoloCanvas);
+
+        function drawFrame() {
+          if (isVideoPlaying) {
+            streamTick += 0.025;
+          }
+          const w = holoCanvas.width;
+          const h = holoCanvas.height;
+
+          ctx.fillStyle = 'rgba(3, 7, 18, 0.28)';
+          ctx.fillRect(0, 0, w, h);
+
+          // Subtle HUD grid
+          ctx.strokeStyle = 'rgba(56, 189, 248, 0.08)';
+          ctx.lineWidth = 1;
+          const step = 36;
+          for (let x = 0; x < w; x += step) {
+            ctx.beginPath();
+            ctx.moveTo(x, 0);
+            ctx.lineTo(x, h);
+            ctx.stroke();
+          }
+          for (let y = 0; y < h; y += step) {
+            ctx.beginPath();
+            ctx.moveTo(0, y);
+            ctx.lineTo(w, y);
+            ctx.stroke();
+          }
+
+          const cx = w * 0.5;
+          const cy = h * 0.5;
+
+          if (activeVideo.mode === 'orbital') {
+            for (let r = 1; r <= 4; r++) {
+              const radius = r * Math.min(w, h) * 0.1;
+              ctx.beginPath();
+              ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+              ctx.strokeStyle = r % 2 === 0 ? 'rgba(52, 211, 153, 0.35)' : 'rgba(56, 189, 248, 0.35)';
+              ctx.lineWidth = 1.5;
+              ctx.stroke();
+
+              const angle = streamTick * (1.4 - r * 0.2) + r;
+              const px = cx + Math.cos(angle) * radius;
+              const py = cy + Math.sin(angle) * radius;
+              ctx.beginPath();
+              ctx.arc(px, py, 5, 0, Math.PI * 2);
+              ctx.fillStyle = activeVideo.colorA;
+              ctx.fill();
+            }
+          } else if (activeVideo.mode === 'helix') {
+            for (let i = 0; i < 36; i++) {
+              const x = (w * 0.15) + (i / 35) * (w * 0.7);
+              const phase = streamTick * 2 + i * 0.28;
+              const y1 = cy + Math.sin(phase) * (h * 0.22);
+              const y2 = cy - Math.sin(phase) * (h * 0.22);
+
+              ctx.strokeStyle = 'rgba(148, 163, 184, 0.22)';
+              ctx.beginPath();
+              ctx.moveTo(x, y1);
+              ctx.lineTo(x, y2);
+              ctx.stroke();
+
+              ctx.fillStyle = activeVideo.colorA;
+              ctx.beginPath();
+              ctx.arc(x, y1, 4, 0, Math.PI * 2);
+              ctx.fill();
+
+              ctx.fillStyle = activeVideo.colorB;
+              ctx.beginPath();
+              ctx.arc(x, y2, 4, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          } else {
+            for (let band = 0; band < 3; band++) {
+              ctx.beginPath();
+              for (let x = 0; x <= w; x += 10) {
+                const y = cy + Math.sin(x * 0.015 + streamTick * (1.5 + band * 0.4) + band) * (28 + band * 16);
+                if (x === 0) ctx.moveTo(x, y);
+                else ctx.lineTo(x, y);
+              }
+              ctx.strokeStyle = band === 0 ? activeVideo.colorA : activeVideo.colorB;
+              ctx.lineWidth = 2;
+              ctx.stroke();
+            }
+
+            for (let p = 0; p < 22; p++) {
+              const px = ((p * 97 + streamTick * 55) % w);
+              const py = cy + Math.cos(p + streamTick * 1.4) * (h * 0.28);
+              ctx.fillStyle = p % 2 === 0 ? activeVideo.colorA : activeVideo.colorB;
+              ctx.beginPath();
+              ctx.arc(px, py, 3, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          }
+
+          if (videoTimecode && isVideoPlaying) {
+            const secs = Math.floor(streamTick * 12) % 60;
+            const mins = (14 + Math.floor((streamTick * 12) / 60)) % 60;
+            videoTimecode.textContent = `00:${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}:24`;
+          }
+
+          animFrameId = requestAnimationFrame(drawFrame);
+        }
+
+        drawFrame();
+      }
+
+      // ----------------------------------------------------------------------
+      // 6. DOCUMENTS FOLDER RENDERING
+      // ----------------------------------------------------------------------
+      const documentsGrid = document.getElementById('documentsFolderGrid');
+
+      function renderDocumentsFolder() {
+        if (!documentsGrid) return;
+        documentsGrid.innerHTML = DOCUMENTS_REPOSITORY.map((doc) => `
+          <div class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full badge-glow-amber text-[11px] font-mono-code">${escapeHtml(doc.tag)}</span>
+                <span class="text-[11px] font-mono-code text-slate-400">${escapeHtml(doc.pages)} • ${escapeHtml(doc.size)}</span>
+              </div>
+              <h3 class="font-display text-sm sm:text-base font-bold text-white">${escapeHtml(doc.title)}</h3>
+              <p class="text-[11px] font-mono-code text-sky-300 truncate">Documents/${escapeHtml(doc.filename)}</p>
+              <p class="text-xs text-slate-300 leading-relaxed">${escapeHtml(doc.summary)}</p>
+            </div>
+            <div class="flex items-center gap-2 pt-1">
+              <button type="button" data-read-doc="${doc.id}" class="read-doc-btn flex-1 py-2 rounded-xl glass-pill text-xs font-semibold text-white flex items-center justify-center gap-1.5">
+                <i data-lucide="book-open" class="w-3.5 h-3.5 text-amber-300"></i>
+                <span>Preview Brief</span>
+              </button>
+              <button type="button" data-download-doc="${doc.id}" class="download-doc-btn px-3 py-2 rounded-xl glass-btn-primary text-xs font-semibold text-white" title="Download Summary">
+                <i data-lucide="download" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+        `).join('');
+
+        documentsGrid.querySelectorAll('.read-doc-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const found = DOCUMENTS_REPOSITORY.find((d) => d.id === btn.dataset.readDoc);
+            if (found) {
+              openInspectorModal(
+                `Documents Folder • ${found.tag}`,
+                found.title,
+                `
+                  <div class="glass-card rounded-xl p-3 font-mono-code text-xs text-amber-300">
+                    File: Documents/${escapeHtml(found.filename)} (${escapeHtml(found.pages)}, ${escapeHtml(found.size)})
+                  </div>
+                  <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">${escapeHtml(found.summary)}</p>
+                  <p class="text-xs text-slate-400 leading-relaxed">
+                    Section 1.0 Executive Abstract: Established under the AI-WorLd-2070 cooperative protocol, this specification defines verifiable human oversight, zero-carbon compute allocation, and resilient glassmorphic telemetry standards across global nodes.
+                  </p>
+                `
+              );
+            }
+          });
+        });
+
+        documentsGrid.querySelectorAll('.download-doc-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const found = DOCUMENTS_REPOSITORY.find((d) => d.id === btn.dataset.downloadDoc);
+            if (found) {
+              const blob = new Blob([`${found.title}\nFile: Documents/${found.filename}\n\n${found.summary}\n\nPublished by AI-WorLd-2070 (Jonathan Mugisha).`], { type: 'text/plain;charset=utf-8' });
+              const url = URL.createObjectURL(blob);
+              const a = document.createElement('a');
+              a.href = url;
+              a.download = found.filename.replace('.pdf', '.txt');
+              document.body.appendChild(a);
+              a.click();
+              document.body.removeChild(a);
+              URL.revokeObjectURL(url);
+              showToast(`Exported ${found.title}`);
+            }
+          });
+        });
+
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      // ----------------------------------------------------------------------
+      // 7. MODAL, TOAST, FORM & TELEMETRY CHART
+      // ----------------------------------------------------------------------
+      const inspectorModal = document.getElementById('glassInspectorModal');
+      const modalBadge = document.getElementById('modalBadge');
+      const modalTitle = document.getElementById('modalTitle');
+      const modalBody = document.getElementById('modalBody');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+
+      function openInspectorModal(badge, title, bodyHtml) {
+        if (!inspectorModal) return;
+        modalBadge.textContent = badge;
+        modalTitle.textContent = title;
+        modalBody.innerHTML = bodyHtml;
+        inspectorModal.classList.remove('hidden');
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      function closeInspectorModal() {
+        if (inspectorModal) inspectorModal.classList.add('hidden');
+      }
+
+      if (closeModalBtn) closeModalBtn.addEventListener('click', closeInspectorModal);
+      if (inspectorModal) {
+        inspectorModal.addEventListener('click', (e) => {
+          if (e.target === inspectorModal) closeInspectorModal();
+        });
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('glassToast');
+        const toastText = document.getElementById('glassToastText');
+        if (!toast || !toastText) return;
+        toastText.textContent = msg;
+        toast.classList.remove('hidden');
+        setTimeout(() => {
+          toast.classList.add('hidden');
+        }, 3400);
+      }
+
+      const contactForm = document.getElementById('contactDispatchForm');
+      if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const sender = document.getElementById('senderName').value.trim();
+          contactForm.reset();
+          showToast(`Transmission logged for ${sender || 'Guest'}. Jonathan Mugisha will respond shortly.`);
+        });
+      }
+
+      function initGrowthChart() {
+        const ctxEl = document.getElementById('growthTelemetryChart');
+        if (!ctxEl || typeof Chart === 'undefined') return;
+        new Chart(ctxEl, {
+          type: 'line',
+          data: {
+            labels: ['2025', '2035', '2045', '2055', '2065', '2070'],
+            datasets: [
+              {
+                label: 'Neural Compute (ZettaFLOPS)',
+                data: [1.2, 8.4, 24.0, 48.5, 71.2, 84.6],
+                borderColor: '#38bdf8',
+                backgroundColor: 'rgba(56, 189, 248, 0.16)',
+                fill: true,
+                tension: 0.38,
+                borderWidth: 2.5
+              },
+              {
+                label: 'Orbital Clean Energy Index',
+                data: [14, 29, 52, 74, 91, 99.4],
+                borderColor: '#a78bfa',
+                backgroundColor: 'rgba(167, 139, 250, 0.12)',
+                fill: true,
+                tension: 0.38,
+                borderWidth: 2.5
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: {
+                labels: { color: '#cbd5e1', font: { size: 11 } }
+              }
+            },
+            scales: {
+              x: {
+                ticks: { color: '#94a3b8', font: { size: 11 } },
+                grid: { color: 'rgba(255, 255, 255, 0.06)' }
+              },
+              y: {
+                ticks: { color: '#94a3b8', font: { size: 11 } },
+                grid: { color: 'rgba(255, 255, 255, 0.06)' }
+              }
+            }
+          }
+        });
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      // Initialize all modules on DOM ready
+      renderImagesFolder('all');
+      renderVideosPlaylist();
+      renderDocumentsFolder();
+      startHoloStreamLoop();
+      initGrowthChart();
+      if (window.lucide) window.lucide.createIcons();
+    })();
+  </script>
+</body>
+</html>
